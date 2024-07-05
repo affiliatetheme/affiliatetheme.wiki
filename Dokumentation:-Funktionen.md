@@ -172,7 +172,7 @@ Die wichtigste Regel, welche nicht fehlen darf, ist die des <mark>Beitrags-Typs<
 
 Hier auch nochmal ein Beispielbild:
 
-<a class="lightbox" href="/wp-content/uploads/affiliatetheme/eigene-felder-regeln.jpg"><img class="alignnone size-full wp-image-3126" src="/wp-content/uploads/affiliatetheme/eigene-felder-regeln.jpg" alt="eigene-felder-regeln" width="815" height="596" /></a>
+<img class="alignnone size-full wp-image-3126" src="https://i.imgur.com/FM7DBTa.jpeg" alt="eigene-felder-regeln" width="815" height="596" />
 
 [alert style="info"]<strong>Tipp:</strong> Du kannst beispielsweise die Eigenschaften <mark>nur für bestimmte Taxonomien anzeigen lassen</mark>. Dadurch ist es möglich für verschiedene Produktarten (z.B. Drucker, Headsets, Smartphones) auch unterschiedliche Felder bereitzustellen - schaue dir einfach die Regeln im Detail ein, die Möglichkeiten sind grenzenlos![/alert]
 
@@ -1180,9 +1180,9 @@ AWIN ist nach dem Zusammenschluss von zanox und affilinet das größte deutsche 
 
 <strong>Schritt 2:</strong> Navigiere zu "Tools &gt; Create-a-Feed". (Du hast diesen Punkt nicht? Dann hast du noch keinen aktiven Advertiser mit entsprechenden Daten für Feeds.)
 
-<strong>Schritt 3:</strong> Im ersten Schritt musst du die gewünschten Daten auswählen (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-08-ccsv-awin-01.png">Screenshot</a>). Du hast die Möglichkeit deinen Feed nach Kategorie, Advertiser und Marken zu filtern. Du solltest deine Feeds so gut wie möglich filtern, um die Datenmenge gering zu halten. Je kleiner der Feed ist, desto schneller kann dieser auch verarbeitet werden.
+<strong>Schritt 3:</strong> Im ersten Schritt musst du die gewünschten Daten auswählen (<a class="lightbox-text" href="https://i.imgur.com/zxHY826.png">Screenshot</a>). Du hast die Möglichkeit deinen Feed nach Kategorie, Advertiser und Marken zu filtern. Du solltest deine Feeds so gut wie möglich filtern, um die Datenmenge gering zu halten. Je kleiner der Feed ist, desto schneller kann dieser auch verarbeitet werden.
 
-<strong>Schritt 4:</strong> Im nächsten Schritt hast du noch diverse Optionen für den Inhalt des Feeds. Wir empfehlen zusätzlich zu den Standard-Einstellungen einen Haken bei "EAN" (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-08-awin-02.png">Screenshot</a>) zu setzen. Optional kannst du noch das Feld "large_image" unter "Bilder" mit anhaken, so kannst du sichergehen das du für alle Produkte auch Bilder bekommst. Seit Version 1.4.6 kannst du zusätzlich das Feld "product_price_old" nutzen um einen alten Preis (z.B. UVP) zu erhalten. Bei "Eigenschaften des Datenfeed" bitte folgende Einstellungen vornehmen: (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-08-awin-03.png">Screenshot</a>)
+<strong>Schritt 4:</strong> Im nächsten Schritt hast du noch diverse Optionen für den Inhalt des Feeds. Wir empfehlen zusätzlich zu den Standard-Einstellungen einen Haken bei "EAN" (<a class="lightbox-text" href="https://i.imgur.com/LNDEeQQ.png">Screenshot</a>) zu setzen. Optional kannst du noch das Feld "large_image" unter "Bilder" mit anhaken, so kannst du sichergehen das du für alle Produkte auch Bilder bekommst. Seit Version 1.4.6 kannst du zusätzlich das Feld "product_price_old" nutzen um einen alten Preis (z.B. UVP) zu erhalten. Bei "Eigenschaften des Datenfeed" bitte folgende Einstellungen vornehmen: (<a class="lightbox-text" href="https://i.imgur.com/HI1ahFL.png">Screenshot</a>)
 <ul>
  	<li>Format des Datenfeeds: CSV</li>
  	<li>Feldtrennzeichen: , (Komma)</li>
@@ -1199,9 +1199,9 @@ Nach dem MediaMarkt (und Saturn) lange Zeit bei affilinet und Zanox gelistet war
 
 <strong>Schritt 2:</strong> Klicke anschließend auf "Kampagnen &gt; <a class="lightbox-text" href="https://pvn.mediamarkt.de/campaigns-productdata.do">Produktdaten</a>". Wähle auf der linken Seite den gewünschten Feed aus.
 
-<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
+<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="https://i.imgur.com/YxkxsZ1.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
 
-<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-02.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
+<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="https://i.imgur.com/qmZpkrS.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="https://i.imgur.com/RvrNxuI.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
 
 <strong>Schritt 5:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "MediaMarkt" an und nutze die kopierte Feed-URL.
 
@@ -1214,9 +1214,9 @@ Zu Saturn muss man nicht viel Weiteres erklären. Unterm Strich ist es dasselbe 
 
 <strong>Schritt 2:</strong> Klicke anschließend auf "Kampagnen &gt; <a class="lightbox-text" href="https://pvn.saturn.de/campaigns-productdata.do">Produktdaten</a>". Wähle auf der linken Seite den gewünschten Feed aus.
 
-<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
+<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="https://i.imgur.com/eqiBB2T.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
 
-<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-02.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
+<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="https://i.imgur.com/Fwx1xh6.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="https://i.imgur.com/laK9rsX.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
 
 <strong>Schritt 5:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "Saturn" an und nutze die kopierte Feed-URL.
 
@@ -1229,11 +1229,11 @@ Auch bei Webgains haben wir (und viele unserer User) lange gebettelt, dass sie d
 
 <strong>Schritt 2:</strong> Klicke bitte anschließend auf "Werbemittel &gt; Einen Produktfeed erstellen". Wähle die gewünschten Programme aus, dessen Daten du beziehen möchtest.
 
-<strong>Schritt 3:</strong> Im Schritt "Kategorienauswahl" kannst du die Daten nach Kategorien filtern. Wir empfehlen den Feed so "klein" wie Möglich zu halten - da viele Webspaces mit großen Datenmengen Probleme haben könnten. (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-webgains-01.png">Screenshot</a>)
+<strong>Schritt 3:</strong> Im Schritt "Kategorienauswahl" kannst du die Daten nach Kategorien filtern. Wir empfehlen den Feed so "klein" wie Möglich zu halten - da viele Webspaces mit großen Datenmengen Probleme haben könnten. (<a class="lightbox-text" href="https://i.imgur.com/LmoLfvV.png">Screenshot</a>)
 
-<strong>Schritt 4:</strong> Im Schritt "Formatierungsoptionen" kannst du die Spalten der CSV-Datei bearbeiten. Wir empfehlen hier die Standardeinstellung. (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-webgains-02.png">Screenshot</a>)
+<strong>Schritt 4:</strong> Im Schritt "Formatierungsoptionen" kannst du die Spalten der CSV-Datei bearbeiten. Wir empfehlen hier die Standardeinstellung. (<a class="lightbox-text" href="https://i.imgur.com/ZknQ1sy.png">Screenshot</a>)
 
-<strong>Schritt 5:</strong> Im letzten Schritt "Downloadmöglichkeiten" lässt du die Einstellungen auf Standard (CSV-Trennzeichen: "Komma", Komprimierung: "keine") und kopierst die URL im unteren Textfeld "von einer URL herunterladen". (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-webgains-03.png">Screenshot</a>)
+<strong>Schritt 5:</strong> Im letzten Schritt "Downloadmöglichkeiten" lässt du die Einstellungen auf Standard (CSV-Trennzeichen: "Komma", Komprimierung: "keine") und kopierst die URL im unteren Textfeld "von einer URL herunterladen". (<a class="lightbox-text" href="https://i.imgur.com/XEUo7ZU.png">Screenshot</a>)
 
 <strong>Schritt 6:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "Webgains" an und nutze die kopierte Feed-URL.
 
@@ -1246,9 +1246,9 @@ Auch Otto hat affilinet bzw. nun AWIN den Rücken gekehrt und sein eigenes, inte
 
 <strong>Schritt 2:</strong> Klicke anschließend auf "Kampagnen &gt; <a class="lightbox-text" href="https://partnerprogramm.otto.de/campaigns-productdata.do">Produktdaten</a>". Wähle auf der linken Seite den gewünschten Feed aus.
 
-<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
+<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="https://i.imgur.com/9BIJuLP.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
 
-<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-02.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
+<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="https://i.imgur.com/hhCTBjH.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="https://i.imgur.com/qQ6iLei.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
 
 <strong>Schritt 5:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "Otto" an und nutze die kopierte Feed-URL.
 
@@ -1260,9 +1260,9 @@ Die Vorgehensweise ist identisch zu MediaMarkt, SATURN und Otto. Wir haben daher
 
 <strong>Schritt 2:</strong> Klicke anschließend auf "Kampagnen &gt; <a href="https://partner.cyberport.de/campaigns-productdata.do">Produktdaten</a>". Wähle auf der linken Seite den gewünschten Feed aus.
 
-<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
+<strong>Schritt 3:</strong> Du kannst jetzt im unteren Bereich (<a class="lightbox-text" href="https://i.imgur.com/r3f3ECD.png">Screenshot</a>) den Feed noch weiter filtern, z.B. nach einem Keyword (z.B. Fernseher) oder nach einem Hersteller (z.B. Apple). Du kannst ein <strong>*</strong> (Sternchen) als Wildcard nutzen.
 
-<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-02.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-mm-01.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
+<strong>Schritt 4:</strong> Solltest du einen Filter gesetzt haben, kopiere bitte die CSV-Format URL aus dem unteren Textfeld unter dem Reiter "Gefilterte Feed-Links" (<a class="lightbox-text" href="https://i.imgur.com/JcsR5MN.png">Screenshot</a>). Ansonsten kopiere bitte die CSV-Format URL aus dem oberen Bereich "Standard Feed-Links" (<a href="https://i.imgur.com/JB1sC56.png" target="_blank" rel="noopener noreferrer">Screenshot</a>)
 
 <strong>Schritt 5:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "Cyberport" an und nutze die kopierte Feed-URL.
 
@@ -1273,9 +1273,9 @@ Die Vorgehensweise ist identisch zu MediaMarkt, SATURN und Otto. Wir haben daher
 
 <strong>Schritt 2:</strong> Klicke anschließend auf "Programme &gt; <a href="https://cct.connects.ch/partner/programs/partnerships" target="_blank" rel="noopener noreferrer">Meine Partnerschaften</a>". Wähle auf der rechten Seite deinen gewünschtes Programm aus und klicke auf "Mehr Informationen".
 
-<strong>Schritt 3:</strong> Sofern dieses Programm Produkt-Daten zur Verfügung stellt, kannst du auf der linken Seite auf Produktdaten klicken (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-11-18-webgains-02.png">Screenshot</a>).
+<strong>Schritt 3:</strong> Sofern dieses Programm Produkt-Daten zur Verfügung stellt, kannst du auf der linken Seite auf Produktdaten klicken (<a class="lightbox-text" href="https://i.imgur.com/ZcUAkSf.png">Screenshot</a>).
 
-<strong>Schritt 4:</strong> Ändere keine Spaltennamen, da sonst unser Script die Zuordnung zu den einzelnen Spalten verliert. Kopiere dir einfach die untenstehende CSV-URL und achte darauf das alle Haken gesetzt sind. (<a class="lightbox-text" href="/wp-content/uploads/affiliatetheme/2019/11/2019-12-02-connects-2.png">Screenshot</a>).
+<strong>Schritt 4:</strong> Ändere keine Spaltennamen, da sonst unser Script die Zuordnung zu den einzelnen Spalten verliert. Kopiere dir einfach die untenstehende CSV-URL und achte darauf das alle Haken gesetzt sind. (<a class="lightbox-text" href="https://i.imgur.com/LwWbBSW.png">Screenshot</a>).
 
 <strong>Schritt 5:</strong> Lege im Backend des CSV Importers einen neuen Feed mit dem Template "Connects" an und nutze die kopierte Feed-URL. <strong>Der Name des Feeds wird in diesem Fall auch als Shop-Name für alle Produkte verwendet.</strong> Achte daher hier auf eine sinnvolle Benennung.
 
@@ -1443,7 +1443,8 @@ Wenn du im Dashboard eingeloggt bist, klicke auf "<strong>Accounts</strong>" &gt
 <h4>Company ID - neu mit 1.2</h4>
 Die Company ID ist seit dem Update 1.2 pflicht. Diese findest du eingeloggt in deinem CJ Affiliate Portal. Du findest diese oben rechts neben deinem Firmennamen in Klammern. Siehe Screenshot.
 
-<a class="lightbox" href="/wp-content/uploads/affiliatetheme/2017/06/cj-affiliate-company-id.png"><img class="alignnone size-full wp-image-187303" src="/wp-content/uploads/affiliatetheme/2017/06/cj-affiliate-company-id.png" alt="" width="1470" height="316" /></a>
+<img class="alignnone size-full wp-image-187303" src="https://i.imgur.com/HYgvDiT.png" alt="" width="1470" height="316" />
+
 <h4>Produktstatus</h4>
 Mit dieser Option kannst du festlegen, mit welchem Status neu importierte Produkte definiert werden. Du kannst z.B. neue Produkte erst einmal als Entwurf importieren, um diese später noch zu bearbeiten, bevor diese öffentlich sichtbar sind. Alternativ kannst du die Produkte auch sofort veröffentlichen.
 <h4>Beschreibung</h4>
