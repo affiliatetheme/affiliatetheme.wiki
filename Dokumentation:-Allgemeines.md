@@ -453,7 +453,7 @@ Solche Tutorials erscheinen übrigens öfter (auch auf Nachfrage) in unserm Foru
 
 Da immer wieder die Frage kommt, wieso Taxonomien nicht automatisch in der Tabelle ausgegeben werden gibt es heute ein kleines Tutorial wie ihr diese Werte automatisch mit Hilfe der "eigenen Felder" aufsetzt und das komplett automatisch.
 
-<img class="img-responsive aligncenter" src="/wp-content/uploads/affiliatetheme/2016/05/taxonomie-in-table-product.png" />
+<img class="img-responsive aligncenter" src="https://i.imgur.com/Bc6Wy06.png" />
 
 Diese Anleitung bezieht sich auf eine eigene Feld-Gruppe für die Tabelle. Wenn ihr nur eine einzige Feld-Gruppe für Eigenschaften und die Tabellen verwenden wollt muss bei der Taxonomien unter <mark>Optionen » Produkt</mark> der Haken bei <mark>Frontend » anzeigen</mark> deaktiviert werden.
 
@@ -485,7 +485,7 @@ Und jetzt der aller aller wichtigste Punkt!
 
 Der Punkt <mark>Einträge laden</mark> muss auf <mark>JA</mark> stehen, damit sich der Wert beim Speichern eures Produkts die Werte aus der gesetzten Taxonomie automatisch zieht.
 
-<img class="img-responsive aligncenter" src="/wp-content/uploads/affiliatetheme/2016/05/taxonomie-in-table-product-settings.png" />
+<img class="img-responsive aligncenter" src="https://i.imgur.com/BQ1qQo2.png" />
 
 Und voilà, schon werden in euren Vergleichstabellen automatisch die Taxonomien eingetragen und ihr habt die volle Kontrolle darüber welche Einträge erscheinen und welche nicht. :)
 
@@ -509,7 +509,7 @@ Um die Produkt ID auszulesen, gibt es grundsätzlich 2 Möglichkeiten:
 
 1) Du öffnest das Produkt im Backend und schaust oben in die URL der Browserzeile, dort findest du die ID:
 
-<a class="lightbox" href="/wp-content/uploads/affiliatetheme/2017/04/produkt-id-auslesen.png"><img class="aligncenter size-full wp-image-106322" src="/wp-content/uploads/affiliatetheme/2017/04/produkt-id-auslesen.png" alt="" width="832" height="152" /></a>
+<img class="aligncenter size-full wp-image-106322" src="https://i.imgur.com/BTLcqUK.png" alt="" width="832" height="152" />
 
 2) Du packst die ID in die Übersicht der Produkte, das kannst du mit wenigen Codezeilen machen.
 
