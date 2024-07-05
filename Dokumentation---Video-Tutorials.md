@@ -1,5 +1,3 @@
-# Dokumentation / Video Tutorials
-
 ## Staffel 1: Kurzanleitung WordPress
 
 Lerne aus unseren Videos den Umgang mit WordPress.
